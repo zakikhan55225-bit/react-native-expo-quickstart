@@ -100,3 +100,4 @@ const styles = StyleSheet.create({
   live: { flex: 1, backgroundColor: '#000', paddingBottom: 48, paddingTop: 32 },
   video: { flex: 1 },
   waiting: { flex: 1, color: '#fff', textAlign: 'center', textAlignVertical: 'center' },
+  });
